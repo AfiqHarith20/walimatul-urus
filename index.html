@@ -21,11 +21,12 @@
     a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
     ::selection{background:var(--rose);color:white}
     img{max-width:100%}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
     .serif{font-family:"Italiana",serif;font-weight:400}
     .script{font-family:"Great Vibes",cursive;font-weight:400}
-    .eyebrow{font-size:10px;letter-spacing:.31em;text-transform:uppercase;font-weight:600}
+    .eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
     .gold-rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.75}
-    .section-label{display:flex;align-items:center;gap:15px;justify-content:center;color:var(--olive);font-size:10px;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+    .section-label{display:flex;align-items:center;gap:15px;justify-content:center;color:var(--olive);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
     .section-label:before,.section-label:after{content:"";height:1px;width:35px;background:currentColor;opacity:.55}
     .botanical{position:absolute;pointer-events:none;color:var(--olive);opacity:.85}
     .botanical svg{width:100%;height:100%;overflow:visible}
@@ -50,13 +51,13 @@
     .cover-content{position:relative;width:min(100%,620px);text-align:center;padding:60px 12px 80px;text-shadow:0 2px 22px rgba(26,0,8,.75)}
     .cover .bismillah{font-family:"Great Vibes",cursive;font-size:clamp(31px,8vw,48px);color:#f6e5d0;margin:0 0 30px}
     .cover .tiny-ornament{color:var(--gold);font-size:24px;line-height:1;margin:20px 0 22px}
-    .cover .invitation-type{margin:0;color:#d6dfa6;font-size:clamp(9px,2.6vw,11px);letter-spacing:.3em;font-weight:600}
+    .cover .invitation-type{margin:0;color:#d6dfa6;font-size:clamp(11px,2.8vw,13px);letter-spacing:.28em;font-weight:600}
     .cover h1{margin:32px 0 31px;font-size:clamp(46px,15vw,150px);line-height:.95;color:#fff0de;white-space:normal;word-break:keep-all}
     .cover h1 span{display:block;font-size:.53em;line-height:.7;margin:20px 0 9px;color:#d9e3ad}
-    .cover .date{margin:26px 0 10px;font-size:clamp(10px,3vw,12px);letter-spacing:.2em;font-weight:600;color:#f4dfcf}
-    .cover .hijri{margin:0;font-size:clamp(8px,2.4vw,10px);letter-spacing:.14em;color:#dcc9b2}
+    .cover .date{margin:26px 0 10px;font-size:clamp(13px,3.2vw,15px);letter-spacing:.18em;font-weight:600;color:#f4dfcf}
+    .cover .hijri{margin:0;font-size:clamp(11px,2.6vw,13px);letter-spacing:.12em;color:#dcc9b2}
     .cover .cover-rule{max-width:210px;margin:0 auto}
-    .scroll-note{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:#e3c6aa;font-size:9px;letter-spacing:.27em;text-transform:uppercase}
+    .scroll-note{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:#e3c6aa;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
     .scroll-note:after{content:"";width:1px;height:25px;background:var(--gold)}
     .stationery{position:relative;padding:92px 19px 108px;background:radial-gradient(circle at 85% 90%,rgba(85,107,47,.22) 0%,transparent 35%),linear-gradient(180deg,#f2cacb 0%,#f3e6c4 18%,#f3e6c4 88%,#f2cacb 100%);color:var(--ink);overflow:hidden}
     .stationery:before{content:"";position:absolute;top:-1px;left:0;right:0;height:35px;background:var(--wine);clip-path:polygon(0 0,100% 0,100% 27%,50% 100%,0 27%)}
@@ -88,6 +89,11 @@
     .details .detail-date{font-family:"Italiana",serif;font-size:clamp(22px,6vw,49px);margin:30px 0 12px}
     .details .detail-time{font-size:clamp(13px,3vw,20px);letter-spacing:.12em;color:#efd6c5;margin:0}
     .details .gold-rule{max-width:220px;margin:auto}
+    .countdown{display:flex;justify-content:center;gap:clamp(12px,4vw,26px);margin:38px 0 6px;flex-wrap:wrap}
+    .countdown-item{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:62px;padding:10px 6px;border:1px solid rgba(201,170,119,.4)}
+    .countdown-num{font-family:"Italiana",serif;font-size:clamp(28px,7vw,44px);line-height:1;color:#fff1df}
+    .countdown-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#efd6c5}
+    .countdown-done{font-size:clamp(16px,4vw,22px);color:#fff1df;margin:38px 0 0}
     .venue{background:var(--ivory);color:var(--ink);padding:90px 18px 100px;position:relative;overflow:hidden}
     .venue:before{content:"";position:absolute;top:0;right:0;width:42%;height:100%;background:linear-gradient(90deg,transparent,rgba(186,131,125,.12));pointer-events:none}
     .venue-inner{max-width:1080px;margin:auto}
@@ -104,7 +110,7 @@
     .venue-info h3{font-family:"Italiana",serif;font-size:clamp(30px,8vw,55px);font-weight:400;line-height:1.08;letter-spacing:.02em;margin:24px 0 0;word-break:break-word;text-shadow:0 2px 18px rgba(0,0,0,.3)}
     .venue-info .ornament-line{color:var(--gold);margin:22px auto}
     .venue-info address{font-size:clamp(14px,3.5vw,17px);line-height:1.75;font-style:normal;max-width:280px;color:#f2dfd5;margin:0 auto}
-    .map-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:34px;padding:15px 22px;border:1px solid var(--gold);text-decoration:none;text-transform:uppercase;font-size:11px;letter-spacing:.16em;font-weight:600;color:#fff2da;transition:background .3s var(--ease-smooth),color .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth),transform .3s var(--ease-smooth);text-align:center}
+    .map-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:34px;padding:15px 22px;border:1px solid var(--gold);text-decoration:none;text-transform:uppercase;font-size:13px;letter-spacing:.14em;font-weight:600;color:#fff2da;transition:background .3s var(--ease-smooth),color .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth),transform .3s var(--ease-smooth);text-align:center}
     .map-cta:hover{background:var(--gold);color:var(--wine);box-shadow:0 12px 28px rgba(0,0,0,.32);transform:translateY(-3px)}
     .map-cta:active{transform:translateY(-1px)}
     .map-cta svg{width:16px;height:16px;flex-shrink:0}
@@ -138,8 +144,8 @@
     .closing p{font-size:clamp(14px,3.5vw,17px);line-height:1.8;max-width:430px;margin:0 auto}
     .closing .signature{font-size:clamp(40px,12vw,80px);line-height:1.1;margin:24px auto 0}
     .closing .section-label{color:var(--olive-lt)}
-    .footer{padding:25px 16px;text-align:center;background:#220610;color:#c9aa92;font-size:clamp(9px,2.6vw,11px);letter-spacing:.14em}
-    .floating-map{position:fixed;z-index:1000;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid var(--gold);background:rgba(55,8,26,.94);color:#fff2dd;text-decoration:none;box-shadow:0 8px 25px rgba(20,0,8,.26);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:0;transform:translateY(15px);pointer-events:none;transition:opacity .4s var(--ease-smooth),transform .4s var(--ease-smooth),box-shadow .25s var(--ease-smooth);max-width:calc(100vw - 24px)}
+    .footer{padding:25px 16px;text-align:center;background:#220610;color:#c9aa92;font-size:clamp(11px,2.6vw,12px);letter-spacing:.12em}
+    .floating-map{position:fixed;z-index:1000;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid var(--gold);background:rgba(55,8,26,.94);color:#fff2dd;text-decoration:none;box-shadow:0 8px 25px rgba(20,0,8,.26);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:0;transform:translateY(15px);pointer-events:none;transition:opacity .4s var(--ease-smooth),transform .4s var(--ease-smooth),box-shadow .25s var(--ease-smooth);max-width:calc(100vw - 24px)}
     .floating-map:hover{box-shadow:0 10px 30px rgba(20,0,8,.4);background:var(--gold);color:var(--wine)}
     .floating-map.show{opacity:1;transform:none;pointer-events:auto}
     .floating-map svg{width:15px;height:15px;flex-shrink:0}
@@ -210,6 +216,13 @@
      <div class="gold-rule" aria-hidden="true"></div>
      <p class="detail-date canva-text">Sabtu, 06 Februari 2027</p>
      <p class="detail-time canva-text">10:00 pagi – 5:00 petang</p>
+     <div id="countdown" class="countdown" aria-hidden="true">
+      <div class="countdown-item"><span class="countdown-num" data-unit="days">00</span><span class="countdown-label">Hari</span></div>
+      <div class="countdown-item"><span class="countdown-num" data-unit="hours">00</span><span class="countdown-label">Jam</span></div>
+      <div class="countdown-item"><span class="countdown-num" data-unit="minutes">00</span><span class="countdown-label">Minit</span></div>
+      <div class="countdown-item"><span class="countdown-num" data-unit="seconds">00</span><span class="countdown-label">Saat</span></div>
+     </div>
+     <p class="sr-only">Baki masa sehingga majlis: dikira secara langsung.</p>
     </div>
    </section>
    <section id="venue" class="venue canva-section" aria-labelledby="venue-title">
@@ -290,6 +303,35 @@
         });
       },{threshold:.1,rootMargin:'0px 0px -8% 0px'});
       document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+
+      const countdownEl=document.getElementById('countdown');
+      if(countdownEl){
+        const target=new Date('2027-02-06T10:00:00+08:00').getTime();
+        const nums={
+          days:countdownEl.querySelector('[data-unit="days"]'),
+          hours:countdownEl.querySelector('[data-unit="hours"]'),
+          minutes:countdownEl.querySelector('[data-unit="minutes"]'),
+          seconds:countdownEl.querySelector('[data-unit="seconds"]')
+        };
+        function tick(){
+          const diff=target-Date.now();
+          if(diff<=0){
+            countdownEl.outerHTML='<p class="countdown-done canva-text">Majlis kami sedang berlangsung!</p>';
+            clearInterval(timer);
+            return;
+          }
+          const d=Math.floor(diff/86400000);
+          const h=Math.floor(diff%86400000/3600000);
+          const m=Math.floor(diff%3600000/60000);
+          const s=Math.floor(diff%60000/1000);
+          nums.days.textContent=String(d).padStart(2,'0');
+          nums.hours.textContent=String(h).padStart(2,'0');
+          nums.minutes.textContent=String(m).padStart(2,'0');
+          nums.seconds.textContent=String(s).padStart(2,'0');
+        }
+        tick();
+        const timer=setInterval(tick,1000);
+      }
 
       const floating=document.getElementById('floating-map-link');
       const cover=document.getElementById('cover');
