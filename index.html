@@ -316,12 +316,23 @@
       coverObserver.observe(cover);
 
       if(window.L){
-        const map=L.map('venue-map',{scrollWheelZoom:false,dragging:true,zoomControl:true}).setView([5.026,118.328],12);
+        const venueLatLng=[5.0289,118.3333];
+        const map=L.map('venue-map',{scrollWheelZoom:false,dragging:true,zoomControl:true}).setView(venueLatLng,16);
         map.attributionControl.setPrefix(false);
         L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
           maxZoom:19,
           attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors'
         }).addTo(map);
+        const pinIcon=L.divIcon({
+          className:'venue-pin',
+          html:'<svg viewBox="0 0 24 24" width="38" height="38"><path d="M12 22s7.2-7.9 7.2-13A7.2 7.2 0 1 0 4.8 9c0 5.1 7.2 13 7.2 13z" fill="#c9aa77" stroke="#5a1424" stroke-width="1.2"/><circle cx="12" cy="9" r="2.6" fill="#5a1424"/></svg>',
+          iconSize:[38,38],
+          iconAnchor:[19,37],
+          popupAnchor:[0,-34]
+        });
+        L.marker(venueLatLng,{icon:pinIcon}).addTo(map)
+          .bindPopup('<strong>NIKI GRAND HALL</strong><br>Jalan Tengah Nipah, Lahad Datu')
+          .openPopup();
         const mapObserver=new IntersectionObserver(entries=>{
           if(entries[0].isIntersecting){map.invalidateSize();mapObserver.disconnect();}
         });
