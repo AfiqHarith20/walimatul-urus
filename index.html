@@ -95,14 +95,15 @@
     .map-wrap{position:relative;min-height:280px;background:#d9d7c5}
     #venue-map{height:100%;min-height:280px;width:100%;filter:sepia(.45) saturate(.65) contrast(.9)}
     .map-corner{position:absolute;z-index:500;inset:12px;border:1px solid rgba(69,66,35,.45);pointer-events:none}
-    .venue-info{background:linear-gradient(150deg,#6b1a2a,#5a1424);color:var(--ivory);padding:42px 24px 48px;position:relative;overflow:hidden}
+    .venue-info{background:linear-gradient(150deg,#6b1a2a,#5a1424);color:var(--ivory);padding:48px 28px 52px;position:relative;overflow:hidden;text-align:center}
     .venue-info:before{content:"";position:absolute;inset:13px;border:1px solid rgba(201,170,119,.43);pointer-events:none}
     .venue-info>*{position:relative}
     .venue-info .eyebrow{color:var(--gold)}
-    .venue-info h3{font-family:"Italiana",serif;font-size:clamp(30px,8vw,55px);font-weight:400;line-height:1.05;margin:26px 0;word-break:break-word}
-    .venue-info address{font-size:clamp(14px,3.5vw,17px);line-height:1.7;font-style:normal;max-width:290px;color:#f2dfd5}
-    .map-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:32px;padding:14px 16px;border:1px solid var(--gold);text-decoration:none;text-transform:uppercase;font-size:11px;letter-spacing:.14em;font-weight:600;color:#fff2da;transition:background .25s,color .25s;text-align:center}
-    .map-cta:hover{background:var(--gold);color:var(--wine)}
+    .venue-info h3{font-family:"Italiana",serif;font-size:clamp(30px,8vw,55px);font-weight:400;line-height:1.08;letter-spacing:.02em;margin:24px 0 0;word-break:break-word;text-shadow:0 2px 18px rgba(0,0,0,.3)}
+    .venue-info .ornament-line{color:var(--gold);margin:22px auto}
+    .venue-info address{font-size:clamp(14px,3.5vw,17px);line-height:1.75;font-style:normal;max-width:280px;color:#f2dfd5;margin:0 auto}
+    .map-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:34px;padding:15px 22px;border:1px solid var(--gold);text-decoration:none;text-transform:uppercase;font-size:11px;letter-spacing:.16em;font-weight:600;color:#fff2da;transition:background .25s,color .25s,box-shadow .25s;text-align:center}
+    .map-cta:hover{background:var(--gold);color:var(--wine);box-shadow:0 10px 24px rgba(0,0,0,.3)}
     .map-cta svg{width:16px;height:16px;flex-shrink:0}
     .contacts{position:relative;overflow:hidden;text-align:center;padding:100px 18px 110px;background:linear-gradient(145deg,#f2cacb,#f3e6c4 45%,#d9dfb4);color:var(--maroon)}
     .contacts:before,.contacts:after{content:"";position:absolute;width:300px;height:450px;background:url("https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg") center/cover;opacity:.17;mask-image:radial-gradient(ellipse,black,transparent 70%);pointer-events:none}
@@ -144,7 +145,7 @@
       .paper .corner{width:170px;height:170px}
       .paper .botanical.left{left:20px;top:22px;width:100px;height:140px}
       .paper .botanical.right{right:20px;bottom:24px;width:100px;height:140px}
-      .venue-grid{grid-template-columns:1.15fr .85fr}.map-wrap,#venue-map{min-height:440px}.venue-info{display:flex;flex-direction:column;justify-content:center;padding:60px 45px}
+      .venue-grid{grid-template-columns:1.15fr .85fr}.map-wrap,#venue-map{min-height:440px}.venue-info{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:60px 45px}
       .contacts{padding:125px 30px 130px}.closing{padding:140px 30px}
     }
     @media(max-width:480px){
@@ -246,6 +247,9 @@
       <div class="venue-info canva-panel">
        <div class="eyebrow">Lokasi majlis</div>
        <h3>NIKI GRAND HALL</h3>
+       <div class="ornament-line" aria-hidden="true">
+        <span>❧</span>
+       </div>
        <address class="canva-text">NIKI GRAND HALL, Jalan Tengah Nipah, 91100 Lahad Datu, Sabah</address>
        <a id="venue-map-link" class="map-cta canva-button" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i> Buka lokasi di Google Maps <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
       </div>
