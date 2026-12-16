@@ -60,9 +60,9 @@
     .paper{position:relative;max-width:800px;margin:auto;padding:72px 24px 78px;text-align:center;background:linear-gradient(122deg,rgba(255,250,236,.9),rgba(244,229,209,.96) 45%,rgba(255,247,231,.9));box-shadow:0 25px 65px rgba(70,35,25,.13),inset 0 0 75px rgba(140,92,57,.07);border:1px solid #d7bb95}
     .paper:before{content:"";position:absolute;inset:11px;border:1.5px solid rgba(85,107,47,.6);pointer-events:none}
     .paper:after{content:"";position:absolute;inset:17px;border:1px solid rgba(122,19,39,.35);pointer-events:none}
-    .paper .corner{position:absolute;width:clamp(160px,42vw,340px);height:clamp(160px,42vw,340px);object-fit:cover;opacity:.5;mix-blend-mode:multiply;filter:blur(13px);mask-image:radial-gradient(circle at 20% 20%,black 10%,transparent 72%);pointer-events:none}
-    .paper .corner.a{left:-70px;top:-70px}
-    .paper .corner.b{right:-70px;bottom:-70px;transform:rotate(180deg)}
+    .paper .corner{position:absolute;width:clamp(90px,24vw,170px);height:clamp(90px,24vw,170px);object-fit:cover;opacity:.72;mix-blend-mode:multiply;mask-image:radial-gradient(circle at 20% 20%,black 10%,transparent 71%);pointer-events:none}
+    .paper .corner.a{left:-30px;top:-30px}
+    .paper .corner.b{right:-30px;bottom:-30px;transform:rotate(180deg)}
     .paper .botanical.left{left:10px;top:18px;width:70px;height:98px;transform:rotate(-14deg)}
     .paper .botanical.right{right:10px;bottom:20px;width:70px;height:98px;transform:rotate(166deg)}
     .paper-content{position:relative;z-index:1}
@@ -145,7 +145,7 @@
       .cover{padding:65px}.cover .frame{inset:28px}
       .cover h1{white-space:nowrap}
       .stationery{padding:125px 35px 145px}.paper{padding:90px 80px 95px}
-      .paper .corner{width:340px;height:340px}
+      .paper .corner{width:170px;height:170px}
       .paper .botanical.left{left:20px;top:22px;width:100px;height:140px}
       .paper .botanical.right{right:20px;bottom:24px;width:100px;height:140px}
       .venue-grid{grid-template-columns:1.15fr .85fr}.map-wrap,#venue-map{min-height:440px}.venue-info{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:60px 45px}
@@ -169,16 +169,6 @@
    <section id="cover" class="cover canva-section" aria-labelledby="couple-title">
     <div class="drape" aria-hidden="true"></div>
     <div class="frame" aria-hidden="true"></div>
-    <div class="botanical" style="width:115px;height:160px;left:5%;top:8%;transform:rotate(-28deg);opacity:.34" aria-hidden="true">
-     <svg>
-      <use href="#leaf-sprig"></use>
-     </svg>
-    </div>
-    <div class="botanical" style="width:100px;height:145px;right:4%;bottom:8%;transform:rotate(155deg);opacity:.3" aria-hidden="true">
-     <svg>
-      <use href="#leaf-sprig"></use>
-     </svg>
-    </div>
     <div class="cover-content">
      <p class="bismillah">Bismillah</p>
      <div class="gold-rule cover-rule" aria-hidden="true"></div>
@@ -193,17 +183,7 @@
    </section>
    <section id="invitation" class="stationery canva-section" aria-labelledby="invitation-title">
     <div class="paper canva-panel reveal">
-     <img id="invitation-floral-top" class="corner a canva-image" src="https://images.pexels.com/photos/32394873/pexels-photo-32394873.jpeg" alt="Burgundy and dusty rose flowers, softly blurred, decorating the invitation corner" loading="lazy"> <img id="invitation-floral-bottom" class="corner b canva-image" src="https://images.pexels.com/photos/32394873/pexels-photo-32394873.jpeg" alt="Burgundy and dusty rose flowers, softly blurred, decorating the invitation corner" loading="lazy">
-     <div class="botanical left" aria-hidden="true">
-      <svg>
-       <use href="#leaf-sprig"></use>
-      </svg>
-     </div>
-     <div class="botanical right" aria-hidden="true">
-      <svg>
-       <use href="#leaf-sprig"></use>
-      </svg>
-     </div>
+     <img id="invitation-floral-top" class="corner a canva-image" src="https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg" alt="Red and pink rose detail decorating the invitation corner" loading="lazy"> <img id="invitation-floral-bottom" class="corner b canva-image" src="https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg" alt="Red and pink rose detail decorating the invitation corner" loading="lazy">
      <div class="paper-content">
       <div class="section-label">Dengan segala hormat</div>
       <h2 id="invitation-title" class="opening">Assalamualaikum w.r.t dan Salam Sejahtera.</h2>
