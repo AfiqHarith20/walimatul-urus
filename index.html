@@ -39,10 +39,6 @@
     .cover{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;isolation:isolate;overflow:hidden;padding:45px 22px;background:radial-gradient(ellipse at 54% 22%,#7e2232 0%,transparent 46%),radial-gradient(ellipse at 10% 95%,#6b7a3e 0%,transparent 44%),linear-gradient(118deg,#4f5e2a 0%,#6b1a2a 52%,#3e4c1f 100%)}
     .cover:before{content:"";position:absolute;inset:-8% -15%;z-index:-2;opacity:.55;background:repeating-linear-gradient(104deg,transparent 0 8%,rgba(255,218,214,.045) 8.3%,transparent 13%,rgba(0,0,0,.18) 18%,transparent 24%);transform:skewX(-7deg)}
     .cover:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 67%,transparent 20%,rgba(16,0,7,.55) 100%)}
-    .cover-floral{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-    .cover-floral img{position:absolute;width:52%;height:55%;object-fit:cover;filter:saturate(.8) contrast(1.09);opacity:.68;mix-blend-mode:screen;mask-image:radial-gradient(ellipse,black 15%,transparent 75%)}
-    .cover-floral .top{top:-14%;left:-17%;transform:rotate(-21deg)}
-    .cover-floral .bottom{bottom:-18%;right:-17%;transform:rotate(170deg)}
     .cover .drape{position:absolute;top:-18%;right:-15%;height:78%;width:37%;background:repeating-linear-gradient(102deg,#f3e6c4 0%,#d4bca2 9%,#fff4df 16%,#ac897b 23%,#f3e6c4 33%);border-radius:0 0 0 70%;transform:rotate(-13deg);opacity:.16;filter:blur(5px)}
     .cover .frame{position:absolute;inset:17px;border:1px solid rgba(216,182,124,.48);pointer-events:none}
     .cover .frame:before,.cover .frame:after{content:"";position:absolute;width:55px;height:55px;border-color:var(--gold);opacity:.8}
@@ -64,9 +60,9 @@
     .paper{position:relative;max-width:800px;margin:auto;padding:72px 24px 78px;text-align:center;background:linear-gradient(122deg,rgba(255,250,236,.9),rgba(244,229,209,.96) 45%,rgba(255,247,231,.9));box-shadow:0 25px 65px rgba(70,35,25,.13),inset 0 0 75px rgba(140,92,57,.07);border:1px solid #d7bb95}
     .paper:before{content:"";position:absolute;inset:11px;border:1.5px solid rgba(85,107,47,.6);pointer-events:none}
     .paper:after{content:"";position:absolute;inset:17px;border:1px solid rgba(122,19,39,.35);pointer-events:none}
-    .paper .corner{position:absolute;width:clamp(90px,24vw,170px);height:clamp(90px,24vw,170px);object-fit:cover;opacity:.72;mix-blend-mode:multiply;mask-image:radial-gradient(circle at 20% 20%,black 10%,transparent 71%);pointer-events:none}
-    .paper .corner.a{left:-30px;top:-30px}
-    .paper .corner.b{right:-30px;bottom:-30px;transform:rotate(180deg)}
+    .paper .corner{position:absolute;width:clamp(160px,42vw,340px);height:clamp(160px,42vw,340px);object-fit:cover;opacity:.5;mix-blend-mode:multiply;filter:blur(13px);mask-image:radial-gradient(circle at 20% 20%,black 10%,transparent 72%);pointer-events:none}
+    .paper .corner.a{left:-70px;top:-70px}
+    .paper .corner.b{right:-70px;bottom:-70px;transform:rotate(180deg)}
     .paper .botanical.left{left:10px;top:18px;width:70px;height:98px;transform:rotate(-14deg)}
     .paper .botanical.right{right:10px;bottom:20px;width:70px;height:98px;transform:rotate(166deg)}
     .paper-content{position:relative;z-index:1}
@@ -146,10 +142,10 @@
     .floating-map svg{width:15px;height:15px;flex-shrink:0}
     .leaflet-control-attribution{font-family:"Jost",sans-serif!important;font-size:10px!important}
     @media(min-width:760px){
-      .cover{padding:65px}.cover .frame{inset:28px}.cover-floral img{width:35%;height:75%}.cover-floral .top{left:-7%;top:-10%}.cover-floral .bottom{right:-8%;bottom:-22%}
+      .cover{padding:65px}.cover .frame{inset:28px}
       .cover h1{white-space:nowrap}
       .stationery{padding:125px 35px 145px}.paper{padding:90px 80px 95px}
-      .paper .corner{width:170px;height:170px}
+      .paper .corner{width:340px;height:340px}
       .paper .botanical.left{left:20px;top:22px;width:100px;height:140px}
       .paper .botanical.right{right:20px;bottom:24px;width:100px;height:140px}
       .venue-grid{grid-template-columns:1.15fr .85fr}.map-wrap,#venue-map{min-height:440px}.venue-info{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:60px 45px}
@@ -172,9 +168,6 @@
   <main>
    <section id="cover" class="cover canva-section" aria-labelledby="couple-title">
     <div class="drape" aria-hidden="true"></div>
-    <div class="cover-floral" aria-hidden="true">
-     <img class="top" src="https://images.pexels.com/photos/32394873/pexels-photo-32394873.jpeg" alt="" loading="lazy"> <img class="bottom" src="https://images.pexels.com/photos/32394873/pexels-photo-32394873.jpeg" alt="" loading="lazy">
-    </div>
     <div class="frame" aria-hidden="true"></div>
     <div class="botanical" style="width:115px;height:160px;left:5%;top:8%;transform:rotate(-28deg);opacity:.34" aria-hidden="true">
      <svg>
@@ -200,7 +193,7 @@
    </section>
    <section id="invitation" class="stationery canva-section" aria-labelledby="invitation-title">
     <div class="paper canva-panel reveal">
-     <img id="invitation-floral-top" class="corner a canva-image" src="https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg" alt="Red and pink rose detail decorating the invitation corner" loading="lazy"> <img id="invitation-floral-bottom" class="corner b canva-image" src="https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg" alt="Red and pink rose detail decorating the invitation corner" loading="lazy">
+     <img id="invitation-floral-top" class="corner a canva-image" src="https://images.pexels.com/photos/32394873/pexels-photo-32394873.jpeg" alt="Burgundy and dusty rose flowers, softly blurred, decorating the invitation corner" loading="lazy"> <img id="invitation-floral-bottom" class="corner b canva-image" src="https://images.pexels.com/photos/32394873/pexels-photo-32394873.jpeg" alt="Burgundy and dusty rose flowers, softly blurred, decorating the invitation corner" loading="lazy">
      <div class="botanical left" aria-hidden="true">
       <svg>
        <use href="#leaf-sprig"></use>
