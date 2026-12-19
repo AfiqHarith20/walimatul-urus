@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#3c0a15">
   <title>Juslina &amp; Harith — Undangan Walimatul Urus</title>
-  <meta name="description" content="Dengan penuh kesyukuran, kami menjemput anda ke Majlis Perkahwinan Juslina &amp; Harith pada Sabtu, 06 Februari 2027 (10:00 Pagi – 5:00 Petang) di Niki Grand Hall, Lahad Datu, Sabah.">
+  <meta name="description" content="Dengan penuh kesyukuran, kami menjemput anda ke Majlis Perkahwinan Juslina &amp; Harith pada Sabtu, 06 Februari 2027 (11:00 Pagi – 5:00 Petang) di Niki Grand Hall, Lahad Datu, Sabah.">
   <link rel="canonical" href="https://afiqharith20.github.io/walimatul-urus/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ms_MY">
   <meta property="og:site_name" content="Undangan Walimatul Urus · Juslina &amp; Harith">
   <meta property="og:url" content="https://afiqharith20.github.io/walimatul-urus/">
   <meta property="og:title" content="Juslina &amp; Harith — Undangan Walimatul Urus">
-  <meta property="og:description" content="Sabtu, 06 Februari 2027 · 10:00 Pagi – 5:00 Petang · Niki Grand Hall, Lahad Datu, Sabah. Klik untuk buka undangan.">
+  <meta property="og:description" content="Sabtu, 06 Februari 2027 · 11:00 Pagi – 5:00 Petang · Niki Grand Hall, Lahad Datu, Sabah. Klik untuk buka undangan.">
   <meta property="og:image" content="https://afiqharith20.github.io/walimatul-urus/assets/img/og-share-card.jpg">
   <meta property="og:image:secure_url" content="https://afiqharith20.github.io/walimatul-urus/assets/img/og-share-card.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -21,14 +21,15 @@
   <meta property="og:image:alt" content="Kad Undangan Walimatul Urus Juslina &amp; Harith — 06 Februari 2027, Niki Grand Hall, Lahad Datu, Sabah">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Juslina &amp; Harith — Undangan Walimatul Urus">
-  <meta name="twitter:description" content="Sabtu, 06 Februari 2027 · 10:00 Pagi – 5:00 Petang · Niki Grand Hall, Lahad Datu, Sabah.">
+  <meta name="twitter:description" content="Sabtu, 06 Februari 2027 · 11:00 Pagi – 5:00 Petang · Niki Grand Hall, Lahad Datu, Sabah.">
   <meta name="twitter:image" content="https://afiqharith20.github.io/walimatul-urus/assets/img/og-share-card.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/img/burgundy-satin-texture.jpg">
   <link rel="preload" as="image" href="assets/img/menu-silk-bg.webp">
-  <link rel="preload" as="image" href="assets/img/baby-pink-silk-bg.webp">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Great+Vibes&amp;family=Italiana&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/menu-floral-hanging.webp">
+  <link rel="preload" as="image" href="assets/img/menu-floral-accent.webp">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Italiana&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
@@ -51,59 +52,61 @@
     .section-label{display:flex;align-items:center;gap:15px;justify-content:center;color:var(--dusty-rose-deep);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
     .section-label:before,.section-label:after{content:"";height:1px;width:35px;background:currentColor;opacity:.55}
 
-    /* ---- page / routing layout & smooth cross-fade transitions ---- */
+    /* ---- page / routing layout & smooth cross-fade transitions (opacity-only on .page prevents fixed-frame snaps) ---- */
     .page{position:fixed;inset:0;display:none;outline:none;z-index:1}
-    .page--active{display:block;z-index:2;animation:pageEnter .56s var(--ease-smooth) backwards}
-    .page--leaving{display:block;z-index:1;pointer-events:none;animation:pageLeave .44s var(--ease-smooth) forwards}
+    .page--active{display:block;z-index:2;animation:pageEnter .44s var(--ease-smooth) backwards}
+    .page--leaving{display:block;z-index:1;pointer-events:none;animation:pageLeave .36s var(--ease-smooth) forwards}
     #details{overflow-y:auto;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
     .cover-page,.menu-page{height:100%;overflow:hidden auto;isolation:isolate}
     .cover-page.page--active,.cover-page.page--leaving{display:flex;align-items:center;justify-content:center}
     .menu-page.page--active,.menu-page.page--leaving{display:flex;align-items:flex-start;justify-content:center;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch}
 
-    @keyframes pageEnter{from{opacity:0;scale:.986}to{opacity:1;scale:1}}
-    @keyframes pageLeave{from{opacity:1;scale:1}to{opacity:0;scale:1.016}}
-    @keyframes riseIn{from{opacity:0;translate:0 20px;scale:.975}to{opacity:1;translate:0 0;scale:1}}
-    @keyframes fadeFloat{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+    @keyframes pageEnter{from{opacity:0}to{opacity:1}}
+    @keyframes pageLeave{from{opacity:1}to{opacity:0}}
+    @keyframes riseIn{from{opacity:0;translate:0 14px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+    @keyframes fadeFloat{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
     @keyframes sealPulse{0%,100%{box-shadow:0 0 0 1.4cqw rgba(247,225,178,.14),0 6px 16px rgba(16,2,6,.56),inset 0 1.5px 2px rgba(255,252,240,.68),inset 0 -2px 4px rgba(82,56,22,.56)}50%{box-shadow:0 0 0 2.5cqw rgba(247,225,178,.24),0 8px 22px rgba(16,2,6,.6),inset 0 1.5px 2px rgba(255,252,240,.75),inset 0 -2px 4px rgba(82,56,22,.56)}}
     @keyframes scrollBob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
 
-    /* ---- Choreographed load & entrance animations per route ---- */
-    .cover-page.page--active .cover-arch-stage{animation:riseIn .85s var(--ease-smooth) .04s backwards}
-    .cover-page.page--active .cover-bismillah{animation:fadeFloat .65s var(--ease-smooth) .2s backwards}
-    .cover-page.page--active .cover-eyebrow{animation:fadeFloat .65s var(--ease-smooth) .27s backwards}
-    .cover-page.page--active .cover-names{animation:fadeFloat .75s var(--ease-smooth) .34s backwards}
-    .cover-page.page--active .cover-date-row{animation:fadeFloat .65s var(--ease-smooth) .42s backwards}
-    .cover-page.page--active .cover-venue-sub{animation:fadeFloat .65s var(--ease-smooth) .47s backwards}
-    .cover-page.page--active .cover-clasp{animation:riseIn .75s var(--ease-smooth) .52s backwards}
-    .cover-page.page--active .cover-wax-seal{animation:sealPulse 3.4s ease-in-out 1.2s infinite}
-    .cover-page.page--active .cover-arch-floral--tl{animation:fadeFloat .8s var(--ease-smooth) .26s backwards}
-    .cover-page.page--active .cover-arch-floral--br{animation:fadeFloat .8s var(--ease-smooth) .34s backwards}
-    .cover-page.page--active .cover-page-foot{animation:fadeFloat .7s var(--ease-smooth) .58s backwards}
+    /* ---- Choreographed load & entrance animations per route (crisp, cohesive timing) ---- */
+    .cover-page.page--active .cover-arch-stage{animation:riseIn .62s var(--ease-smooth) .02s backwards}
+    .cover-page.page--active .cover-bismillah{animation:fadeFloat .5s var(--ease-smooth) .1s backwards}
+    .cover-page.page--active .cover-eyebrow{animation:fadeFloat .5s var(--ease-smooth) .14s backwards}
+    .cover-page.page--active .cover-names{animation:fadeFloat .56s var(--ease-smooth) .18s backwards}
+    .cover-page.page--active .cover-date-row{animation:fadeFloat .5s var(--ease-smooth) .24s backwards}
+    .cover-page.page--active .cover-venue-sub{animation:fadeFloat .5s var(--ease-smooth) .27s backwards}
+    .cover-page.page--active .cover-clasp{animation:riseIn .56s var(--ease-smooth) .3s backwards}
+    .cover-page.page--active .cover-wax-seal{animation:sealPulse 3.4s ease-in-out .95s infinite}
+    .cover-page.page--active .cover-arch-floral--tl{animation:fadeFloat .6s var(--ease-smooth) .16s backwards}
+    .cover-page.page--active .cover-arch-floral--br{animation:fadeFloat .6s var(--ease-smooth) .22s backwards}
+    .cover-page.page--active .cover-page-foot{animation:fadeFloat .5s var(--ease-smooth) .34s backwards}
 
-    .menu-page.page--active .arch-hero{animation:riseIn .76s var(--ease-smooth) .06s backwards}
-    .menu-page.page--active .arch-card--lokasi{animation:riseIn .74s var(--ease-smooth) .16s backwards}
-    .menu-page.page--active .arch-card--date{animation:riseIn .76s var(--ease-smooth) .22s backwards}
-    .menu-page.page--active .arch-card--hubungi{animation:riseIn .76s var(--ease-smooth) .28s backwards}
-    .menu-page.page--active .arch-card--details{animation:riseIn .78s var(--ease-smooth) .34s backwards}
-    .menu-page.page--active .menu-page-foot{animation:fadeFloat .7s var(--ease-smooth) .42s backwards}
+    .menu-page.page--active .arch-hero{animation:riseIn .6s var(--ease-smooth) .04s backwards}
+    .menu-page.page--active .arch-card--lokasi{animation:riseIn .56s var(--ease-smooth) .11s backwards}
+    .menu-page.page--active .arch-card--date{animation:riseIn .58s var(--ease-smooth) .16s backwards}
+    .menu-page.page--active .arch-card--hubungi{animation:riseIn .58s var(--ease-smooth) .21s backwards}
+    .menu-page.page--active .arch-card--details{animation:riseIn .6s var(--ease-smooth) .26s backwards}
+    .menu-page.page--active .menu-page-foot{animation:fadeFloat .52s var(--ease-smooth) .32s backwards}
 
-    #details.page--active .cover-content .bismillah{animation:fadeFloat .72s var(--ease-smooth) .1s backwards}
-    #details.page--active .cover-content .invitation-type{animation:fadeFloat .7s var(--ease-smooth) .2s backwards}
-    #details.page--active .cover-content h1{animation:riseIn .85s var(--ease-smooth) .28s backwards}
-    #details.page--active .cover-content .date{animation:fadeFloat .7s var(--ease-smooth) .4s backwards}
-    #details.page--active .cover-content .hijri{animation:fadeFloat .7s var(--ease-smooth) .46s backwards}
-    #details.page--active .scroll-note{animation:fadeFloat .75s var(--ease-smooth) .56s backwards,scrollBob 2.6s ease-in-out 1.4s infinite}
+    #details.page--active .cover-content .bismillah{animation:fadeFloat .54s var(--ease-smooth) .06s backwards}
+    #details.page--active .cover-content .cover-rule,
+    #details.page--active .cover-content .tiny-ornament{animation:fadeFloat .52s var(--ease-smooth) .11s backwards}
+    #details.page--active .cover-content .invitation-type{animation:fadeFloat .52s var(--ease-smooth) .14s backwards}
+    #details.page--active .cover-content h1{animation:riseIn .64s var(--ease-smooth) .19s backwards}
+    #details.page--active .cover-content .date{animation:fadeFloat .54s var(--ease-smooth) .28s backwards}
+    #details.page--active .cover-content .hijri{animation:fadeFloat .54s var(--ease-smooth) .32s backwards}
+    #details.page--active .scroll-note{animation:fadeFloat .56s var(--ease-smooth) .38s backwards,scrollBob 2.6s ease-in-out 1s infinite}
 
     /* ---- shared frame/texture utilities ---- */
     .tex-paper{background:radial-gradient(circle at 15% 25%,rgba(0,0,0,.025) 0 1px,transparent 1px) 0 0/6px 6px,var(--cream)}
     .oval-frame{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;box-shadow:inset 0 2px 0 rgba(255,255,255,.4),inset 0 -3px 6px rgba(0,0,0,.3),0 10px 24px rgba(0,0,0,.35)}
     .botanical{position:absolute;pointer-events:none;color:var(--olive);opacity:.85}
     .botanical svg{width:100%;height:100%;overflow:visible}
-    .reveal{opacity:0;transform:translateY(26px) scale(.988);transition:opacity .85s var(--ease-smooth),transform .85s var(--ease-smooth);will-change:opacity,transform}
+    .reveal{opacity:0;transform:translateY(18px) scale(.992);transition:opacity .68s var(--ease-smooth),transform .68s var(--ease-smooth);will-change:opacity,transform}
     .reveal.visible{opacity:1;transform:none;will-change:auto}
-    .contact-list li.reveal:nth-child(2){transition-delay:.1s}
-    .contact-list li.reveal:nth-child(3){transition-delay:.2s}
-    .venue-grid .venue-info.reveal{transition-delay:.12s}
+    .contact-list li.reveal:nth-child(2){transition-delay:.08s}
+    .contact-list li.reveal:nth-child(3){transition-delay:.16s}
+    .venue-grid .venue-info.reveal{transition-delay:.1s}
 
     /* ================= COVER (Floral Arch + Interactive Velvet Gate) ================= */
     .cover-page{padding:clamp(18px,3vh,36px) 18px clamp(38px,5.2vh,54px)}
@@ -174,7 +177,8 @@
     @media(min-width:820px){.cover-frame{inset:20px}}
 
     /* ================= MENU (Architectural Arch Stationery Suite — Balanced 5-Color Moodboard) ================= */
-    .menu-page{background:radial-gradient(ellipse at 18% 20%,rgba(253,246,232,.26) 0%,transparent 52%),radial-gradient(ellipse at 84% 80%,rgba(232,191,184,.24) 0%,transparent 54%),url("assets/img/menu-silk-bg.webp") center/cover fixed,var(--cream);color:var(--ink)}
+    .menu-page{background:var(--cream);color:var(--ink)}
+    .menu-page:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 18% 20%,rgba(253,246,232,.26) 0%,transparent 52%),radial-gradient(ellipse at 84% 80%,rgba(232,191,184,.24) 0%,transparent 54%),url("assets/img/menu-silk-bg.webp") center/cover;pointer-events:none}
     .menu-page-frame{position:fixed;inset:12px;border:1.5px solid rgba(201,162,74,.74);box-shadow:inset 0 0 0 4px rgba(247,225,178,.16);pointer-events:none;z-index:0}
     .menu-page-frame:before,.menu-page-frame:after{content:"";position:absolute;width:36px;height:36px}
     .menu-page-frame:before{top:6px;left:6px;border-top:1.5px solid var(--bronze);border-left:1.5px solid var(--bronze)}
@@ -482,6 +486,7 @@
       .cover-corner.b{right:-18px;bottom:-22px}
       .cover h1{margin:24px 0}
       .map-cta{flex-wrap:wrap}
+      .footer{padding:24px 16px 68px}
     }
     @media(max-width:370px){.paper{padding-left:20px;padding-right:20px}.paper .body-copy{font-size:14px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#details{scroll-behavior:auto}.page--active,.page--leaving,.cover-page.page--active *,.menu-page.page--active *,#details.page--active *{animation:none!important}.reveal{opacity:1;transform:none;transition:none;transition-delay:0s}.floating-map,.back-to-menu,.music-toggle,.map-cta,.contact-list a,.contact-list a svg,.cover-gate-door,.cover-gate-trigger,.cover-reveal-monogram,.cover-wax-seal,.cover-open-pill,.cover-arch-floral{transition:none}.map-cta:hover,.map-cta:active,.floating-map:hover,.back-to-menu:hover,.music-toggle:hover,.cover-gate-trigger:hover .cover-wax-seal,.cover-gate-trigger:hover .cover-open-pill{transform:none}.music-toggle.is-playing .music-eq i{animation:none;height:10px}}
@@ -574,7 +579,7 @@
      </div>
 
      <div class="arch-suite-grid">
-      <button type="button" class="arch-card arch-card--date" onclick="goToPage('details')" aria-label="Sabtu, 06 Februari 2027, 10 pagi hingga 5 petang. Buka butiran majlis.">
+      <button type="button" class="arch-card arch-card--date" onclick="goToPage('details')" aria-label="Sabtu, 06 Februari 2027, 11 pagi hingga 5 petang. Buka butiran majlis.">
        <span class="arch-date-icon" aria-hidden="true"><i data-lucide="calendar"></i></span>
        <span class="arch-date-eyebrow">Tarikh &amp; Masa</span>
        <span class="arch-date-num">06</span>
@@ -582,7 +587,7 @@
        <span class="arch-date-year">2027</span>
        <span class="arch-date-rule" aria-hidden="true"></span>
        <span class="arch-date-day">Sabtu</span>
-       <span class="arch-date-time">10 AM – 5 PM</span>
+       <span class="arch-date-time">11 AM – 5 PM</span>
       </button>
 
       <a class="arch-card arch-card--lokasi" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer" aria-label="Lokasi Majlis: Niki Grand Hall di Google Maps">
@@ -660,7 +665,7 @@
       <div class="event-divider" aria-hidden="true"></div>
       <div class="event-slot">
        <span class="event-slot-eyebrow"><i data-lucide="clock" aria-hidden="true"></i> Masa Majlis</span>
-       <p class="detail-time canva-text">10:00 Pagi – 5:00 Petang</p>
+       <p class="detail-time canva-text">11:00 Pagi – 5:00 Petang</p>
        <p class="event-slot-note">Niki Grand Hall, Lahad Datu</p>
       </div>
      </div>
@@ -922,7 +927,7 @@
           const t=setTimeout(()=>{
             el.classList.remove('page--leaving');
             leaveTimers.delete(el);
-          },460);
+          },380);
           leaveTimers.set(el,t);
         }else{
           el.classList.remove('page--active','page--leaving');
@@ -1009,12 +1014,12 @@
             revealObserver.unobserve(entry.target);
           }
         });
-      },{threshold:.08,rootMargin:'0px 0px -6% 0px',root:detailsScrollRoot});
+      },{threshold:.02,rootMargin:'0px 0px 40px 0px',root:detailsScrollRoot});
       document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 
       const countdownEl=document.getElementById('countdown');
       if(countdownEl){
-        const target=new Date('2027-02-06T10:00:00+08:00').getTime();
+        const target=new Date('2027-02-06T11:00:00+08:00').getTime();
         const nums={
           days:countdownEl.querySelector('[data-unit="days"]'),
           hours:countdownEl.querySelector('[data-unit="hours"]'),
@@ -1053,7 +1058,8 @@
 
       if(window.L){
         const venueLatLng=[5.0289,118.3333];
-        const map=L.map('venue-map',{scrollWheelZoom:false,dragging:true,zoomControl:true}).setView(venueLatLng,16);
+        const map=L.map('venue-map',{scrollWheelZoom:false,dragging:true,zoomControl:false}).setView(venueLatLng,16);
+        L.control.zoom({position:'bottomright'}).addTo(map);
         window.__venueMap=map;
         map.attributionControl.setPrefix(false);
         L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
