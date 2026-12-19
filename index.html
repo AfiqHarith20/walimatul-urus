@@ -30,6 +30,13 @@
     .cover-seal:hover{transform:scale(1.04)}
     .cover-seal.opening{transform:scale(1.15);opacity:0}
     .cover-seal-label{pointer-events:none}
+    .menu-page-content{max-width:480px;margin:0 auto;padding:90px 20px 110px;text-align:center;color:var(--ink)}
+    .menu-monogram{display:inline-flex;align-items:center;justify-content:center;gap:4px;width:clamp(110px,24vw,150px);height:clamp(110px,24vw,150px);border-radius:50%;margin:0 auto 24px;background:radial-gradient(circle at 35% 30%,#fff,var(--olive-sage) 65%,var(--olive-deep) 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -3px 6px rgba(0,0,0,.25),0 10px 22px rgba(0,0,0,.2);font-family:"Italiana",serif;font-size:clamp(22px,5vw,32px);color:var(--olive-deep)}
+    .menu-monogram span{font-family:"Great Vibes",cursive;font-size:.8em;margin:0 2px}
+    .menu-eyebrow{color:var(--olive-deep);margin:0 0 42px}
+    .menu-links{display:flex;flex-direction:column;gap:18px;align-items:center}
+    .menu-link{appearance:none;background:transparent;font:inherit;width:100%;max-width:300px}
+    .map-cta.menu-link{color:var(--olive-deep)}
     body{margin:0;background:var(--olive-deep);color:var(--ivory);font-family:"Jost",sans-serif;font-weight:400;overflow-x:hidden;width:100%}
     button,input,select,textarea{font-family:"Jost",sans-serif}
     a{color:inherit}
@@ -200,7 +207,17 @@
      <p class="eyebrow cover-page-cta">Buka Undangan</p>
     </div>
    </section>
-   <section id="menu" class="page" aria-label="Menu undangan"></section>
+   <section id="menu" class="page tex-paper" aria-label="Menu undangan">
+    <div class="menu-page-content">
+     <div class="menu-monogram" aria-hidden="true">J<span>&amp;</span>H</div>
+     <p class="eyebrow menu-eyebrow">Juslina &amp; Harith</p>
+     <div class="menu-links">
+      <button type="button" class="map-cta menu-link" onclick="goToPage('details')">Butiran Majlis</button>
+      <button type="button" class="map-cta menu-link" onclick="goToDetailsContacts()">Hubungi / RSVP</button>
+      <a class="map-cta menu-link" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer">Lokasi Majlis</a>
+     </div>
+    </div>
+   </section>
    <section id="details" class="page">
    <section id="intro" class="cover canva-section" aria-labelledby="couple-title">
     <div class="drape" aria-hidden="true"></div>
@@ -333,6 +350,16 @@
       }
       btn.classList.add('opening');
       setTimeout(()=>goToPage('menu'),500);
+    }
+
+    function goToDetailsContacts(){
+      location.hash='details';
+      setTimeout(()=>{
+        const contactsSection=document.getElementById('contacts');
+        if(contactsSection){
+          contactsSection.scrollIntoView();
+        }
+      },50);
     }
 
     function applyRoute(){
