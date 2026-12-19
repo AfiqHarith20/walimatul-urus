@@ -72,36 +72,41 @@
     /* ================= MENU ================= */
     .menu-page{background:radial-gradient(circle at 15% 25%,rgba(0,0,0,.03) 0 1px,transparent 1px) 0 0/6px 6px,var(--ivory)}
     .menu-page-content{max-width:420px;width:100%;margin:0 auto;padding:28px 20px;text-align:center;color:var(--ink)}
-    .menu-photo-card{position:relative;width:min(100%,220px);aspect-ratio:4/5;margin:0 auto 18px;border:2px solid var(--bronze);outline:1px solid rgba(92,26,46,.35);outline-offset:6px;box-shadow:0 14px 34px rgba(58,15,30,.28)}
+    .menu-photo-card{position:relative;width:min(100%,210px);aspect-ratio:4/5;margin:0 auto 10px;border:2px solid var(--bronze);outline:1px solid rgba(92,26,46,.35);outline-offset:6px;box-shadow:0 14px 34px rgba(58,15,30,.28)}
     .menu-photo-card img{width:100%;height:100%;object-fit:cover;display:block}
     .menu-photo-card .corner-leaf{position:absolute;width:30px;height:42px;color:var(--olive);opacity:.9}
     .menu-photo-card .corner-leaf.tl{left:-15px;top:-18px;transform:rotate(-30deg)}
     .menu-photo-card .corner-leaf.br{right:-15px;bottom:-18px;transform:rotate(150deg)}
-    .menu-monogram{gap:4px;width:clamp(78px,17vw,100px);height:clamp(78px,17vw,100px);margin:0 auto 14px;background:radial-gradient(circle at 35% 30%,#fff,var(--dusty-rose) 65%,var(--burgundy) 100%);border:2px solid var(--bronze);font-family:"Italiana",serif;font-size:clamp(18px,4vw,24px);color:#fff}
+    .menu-floral-cluster{position:absolute;width:62px;height:80px;border-radius:50%;overflow:hidden;border:2px solid var(--bronze);box-shadow:0 8px 18px rgba(58,15,30,.25);z-index:1}
+    .menu-floral-cluster img{width:100%;height:100%;object-fit:cover;display:block}
+    .menu-floral-cluster.left{left:-28px;top:-10px}
+    .menu-floral-cluster.right{right:-28px;bottom:-10px}
+    .menu-bismillah{font-size:15px;color:var(--burgundy);margin:18px 0 10px;letter-spacing:.01em;direction:rtl}
+    .menu-monogram{gap:4px;width:clamp(72px,16vw,92px);height:clamp(72px,16vw,92px);margin:0 auto 12px;background:radial-gradient(circle at 35% 30%,#fff,var(--dusty-rose) 65%,var(--burgundy) 100%);border:2px solid var(--bronze);font-family:"Italiana",serif;font-size:clamp(17px,3.6vw,22px);color:#fff}
     .menu-monogram span{font-family:"Great Vibes",cursive;font-size:.8em;margin:0 2px}
     .menu-eyebrow{color:var(--burgundy);margin:0 0 4px}
-    .menu-subeyebrow{color:var(--dusty-rose-deep);font-size:12px;letter-spacing:.18em;margin:0 0 16px}
-    .menu-date-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:78px;height:78px;margin:0 auto 18px;border-radius:50%/42%;background:radial-gradient(circle at 35% 28%,#fff,var(--baby-pink) 60%,var(--dusty-rose) 100%);border:2px solid var(--bronze);color:var(--burgundy)}
-    .menu-date-badge .day{font-family:"Italiana",serif;font-size:24px;line-height:1}
-    .menu-date-badge .month{font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
-    .menu-links{display:flex;flex-direction:column;gap:13px;align-items:center}
-    .menu-link{appearance:none;background:var(--ivory);font:inherit;width:100%;max-width:300px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border:1px solid currentColor;text-decoration:none;text-transform:uppercase;font-size:12.5px;letter-spacing:.13em;font-weight:600;position:relative;transition:background .3s var(--ease-smooth),color .3s var(--ease-smooth),transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
-    .menu-link:before,.menu-link:after{content:"";position:absolute;top:4px;bottom:4px;width:1px;background:currentColor;opacity:.45}
-    .menu-link:before{left:4px}
-    .menu-link:after{right:4px}
-    .menu-link.c-burgundy{color:var(--burgundy)}
-    .menu-link.c-rose{color:var(--dusty-rose-deep)}
-    .menu-link.c-olive{color:var(--olive-deep)}
-    .menu-link:hover{background:currentColor;box-shadow:0 10px 24px rgba(58,15,30,.22);transform:translateY(-2px)}
-    .menu-link.c-burgundy:hover{color:var(--ivory)}
-    .menu-link.c-rose:hover{color:var(--ivory)}
-    .menu-link.c-olive:hover{color:var(--ivory)}
+    .menu-subeyebrow{color:var(--dusty-rose-deep);font-size:12px;letter-spacing:.18em;margin:0 0 14px}
+    .menu-date-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:74px;height:74px;margin:0 auto 18px;border-radius:50%/42%;background:radial-gradient(circle at 35% 28%,#fff,var(--baby-pink) 60%,var(--dusty-rose) 100%);border:2px solid var(--bronze);color:var(--burgundy)}
+    .menu-date-badge .day{font-family:"Italiana",serif;font-size:22px;line-height:1}
+    .menu-date-badge .month{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+    .menu-links{display:flex;flex-direction:column;gap:13px;align-items:center;width:100%;max-width:300px}
+    .menu-links-row{display:flex;gap:13px;align-items:center;justify-content:center;width:100%}
+    .menu-plaque{appearance:none;background:var(--ivory);font:inherit;cursor:pointer;flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:15px 16px;border:1px solid currentColor;border-radius:4px;text-decoration:none;text-transform:uppercase;font-size:12px;letter-spacing:.11em;font-weight:600;position:relative;transition:background .3s var(--ease-smooth),color .3s var(--ease-smooth),transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
+    .menu-plaque:before,.menu-plaque:after{content:"";position:absolute;top:4px;bottom:4px;width:1px;background:currentColor;opacity:.45}
+    .menu-plaque:before{left:4px}
+    .menu-plaque:after{right:4px}
+    .menu-plaque.c-burgundy{color:var(--burgundy);width:100%}
+    .menu-plaque.c-olive{color:var(--olive-deep)}
+    .menu-plaque:hover{background:currentColor;box-shadow:0 10px 24px rgba(58,15,30,.22);transform:translateY(-2px)}
+    .menu-plaque.c-burgundy:hover,.menu-plaque.c-olive:hover{color:var(--ivory)}
+    .menu-badge-circle{appearance:none;background:radial-gradient(circle at 35% 28%,#fff,var(--baby-pink) 55%,var(--dusty-rose) 100%);font:inherit;cursor:pointer;flex:0 0 auto;width:92px;height:92px;border-radius:50%;border:2px solid var(--bronze);color:var(--dusty-rose-deep);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;box-shadow:0 8px 18px rgba(58,15,30,.2);transition:transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
+    .menu-badge-circle:hover{transform:scale(1.05);box-shadow:0 10px 24px rgba(58,15,30,.25)}
     .menu-page-foot{margin-top:22px;color:#9a7f72;font-size:11px;letter-spacing:.14em}
     .menu-page-corner{position:absolute;width:54px;height:78px;color:var(--olive);opacity:.45;pointer-events:none}
     .menu-page-corner.tl{left:12px;top:12px;transform:rotate(-16deg)}
     .menu-page-corner.br{right:12px;bottom:12px;transform:rotate(164deg)}
 
-    @media(prefers-reduced-motion:reduce){.menu-link:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){.menu-plaque:hover,.menu-badge-circle:hover{transform:none}}
 
     /* ================= DETAILS (restyled content, structure unchanged) ================= */
     .cover{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;isolation:isolate;overflow:hidden;padding:45px 22px}
@@ -281,7 +286,10 @@
       <img src="assets/img/floral-burgundy-rose.jpg" alt="Susunan bunga mawar dan daun eucalyptus" loading="lazy">
       <span class="corner-leaf tl" aria-hidden="true"><svg><use href="#leaf-sprig"></use></svg></span>
       <span class="corner-leaf br" aria-hidden="true"><svg><use href="#leaf-sprig"></use></svg></span>
+      <div class="menu-floral-cluster left" aria-hidden="true"><img src="assets/img/dusty-rose-florals.jpg" alt="" loading="lazy"></div>
+      <div class="menu-floral-cluster right" aria-hidden="true"><img src="assets/img/floral-burgundy-rose.jpg" alt="" loading="lazy"></div>
      </div>
+     <p class="menu-bismillah" lang="ar" aria-hidden="true">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
      <div class="oval-frame menu-monogram" aria-hidden="true">J<span>&amp;</span>H</div>
      <p class="eyebrow menu-eyebrow">Juslina &amp; Harith</p>
      <p class="menu-subeyebrow">Raikan Cinta</p>
@@ -289,9 +297,11 @@
       <span class="day">06</span><span class="month">Feb 2027</span>
      </div>
      <div class="menu-links">
-      <button type="button" class="menu-link c-burgundy" onclick="goToPage('details')">Butiran Majlis</button>
-      <button type="button" class="menu-link c-rose" onclick="goToDetailsContacts()">Hubungi / RSVP</button>
-      <a class="menu-link c-olive" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer">Lokasi Majlis</a>
+      <button type="button" class="menu-plaque c-burgundy" onclick="goToPage('details')">Butiran Majlis</button>
+      <div class="menu-links-row">
+       <a class="menu-plaque c-olive" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer">Lokasi Majlis</a>
+       <button type="button" class="menu-badge-circle" onclick="goToDetailsContacts()">Tekan Sini<br>RSVP</button>
+      </div>
      </div>
      <p class="menu-page-foot">06 Februari 2027 · Lahad Datu, Sabah</p>
     </div>
