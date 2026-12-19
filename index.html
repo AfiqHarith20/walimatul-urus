@@ -18,6 +18,8 @@
     .tex-silk{background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2%,transparent 2% 6%),radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.08),transparent 55%),linear-gradient(135deg,var(--olive-deep),var(--olive-sage) 60%,var(--olive-deep))}
     .tex-paper{background:radial-gradient(circle at 15% 25%,rgba(0,0,0,.025) 0 1px,transparent 1px) 0 0/6px 6px,var(--cream)}
     .tex-velvet{background:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 1.5%,rgba(255,255,255,.03) 1.5% 3%),var(--olive-deep)}
+    .page{display:none}
+    .page--active{display:block}
     body{margin:0;background:var(--olive-deep);color:var(--ivory);font-family:"Jost",sans-serif;font-weight:400;overflow-x:hidden;width:100%}
     button,input,select,textarea{font-family:"Jost",sans-serif}
     a{color:inherit}
@@ -178,7 +180,10 @@
    </symbol>
   </svg>
   <main>
-   <section id="cover" class="cover canva-section" aria-labelledby="couple-title">
+   <section id="cover" class="page" aria-label="Sampul undangan"></section>
+   <section id="menu" class="page" aria-label="Menu undangan"></section>
+   <section id="details" class="page">
+   <section id="intro" class="cover canva-section" aria-labelledby="couple-title">
     <div class="drape" aria-hidden="true"></div>
     <div class="frame" aria-hidden="true"></div>
     <img class="cover-corner a" src="https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg" alt="Red and pink rose detail decorating the cover corner" loading="lazy" aria-hidden="true"> <img class="cover-corner b" src="https://images.pexels.com/photos/32442398/pexels-photo-32442398.jpeg" alt="Red and pink rose detail decorating the cover corner" loading="lazy" aria-hidden="true">
@@ -290,14 +295,36 @@
      <p class="signature script">Juslina &amp; Harith</p>
     </div>
    </section>
+   </section>
   </main>
   <footer class="footer canva-footer">JUSLINA &amp; HARITH · 06 FEBRUARI 2027</footer>
   <a id="floating-map-link" class="floating-map canva-button" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i> Lokasi Majlis</a>
   <script>
+    let revealObserver;
+
+    function goToPage(name){
+      location.hash=name;
+    }
+
+    function applyRoute(){
+      const requested=location.hash.replace('#','');
+      const valid=['cover','menu','details'].includes(requested)?requested:'cover';
+      document.querySelectorAll('.page').forEach(el=>{
+        const active=el.id===valid;
+        el.classList.toggle('page--active',active);
+        el.toggleAttribute('inert',!active);
+        el.setAttribute('aria-hidden',String(!active));
+      });
+      if(revealObserver){
+        document.querySelectorAll('.reveal:not(.visible)').forEach(el=>revealObserver.observe(el));
+      }
+    }
+    window.addEventListener('hashchange',applyRoute);
+
     document.addEventListener('DOMContentLoaded',function(){
       if(window.lucide){lucide.createIcons();}
 
-      const revealObserver=new IntersectionObserver(entries=>{
+      revealObserver=new IntersectionObserver(entries=>{
         entries.forEach(entry=>{
           if(entry.isIntersecting){
             entry.target.classList.add('visible');
@@ -337,11 +364,11 @@
       }
 
       const floating=document.getElementById('floating-map-link');
-      const cover=document.getElementById('cover');
+      const introHero=document.getElementById('intro');
       const coverObserver=new IntersectionObserver(entries=>{
         floating.classList.toggle('show',!entries[0].isIntersecting);
       },{threshold:.08});
-      coverObserver.observe(cover);
+      coverObserver.observe(introHero);
 
       if(window.L){
         const venueLatLng=[5.0289,118.3333];
@@ -366,6 +393,8 @@
         });
         mapObserver.observe(document.getElementById('venue-map'));
       }
+
+      applyRoute();
     });
   </script>
  </body>
