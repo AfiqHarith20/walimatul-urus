@@ -91,13 +91,12 @@
     .menu-date-badge .month{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
     .menu-links{display:flex;flex-direction:column;gap:13px;align-items:center;width:100%;max-width:300px}
     .menu-links-row{display:flex;gap:13px;align-items:center;justify-content:center;width:100%}
-    .menu-plaque{appearance:none;background:var(--ivory);font:inherit;cursor:pointer;flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px 20px;border:2px solid currentColor;text-decoration:none;text-transform:uppercase;font-size:11.5px;letter-spacing:.1em;font-weight:600;position:relative;transition:background .3s var(--ease-smooth),color .3s var(--ease-smooth),transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
-    .menu-plaque.c-burgundy{color:var(--burgundy);width:100%;clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 18px,100% calc(100% - 18px),calc(100% - 18px) 100%,18px 100%,0 calc(100% - 18px),0 18px)}
-    .menu-plaque.c-olive{color:var(--olive-deep);border-radius:46% 12px 46% 12px/12px 46% 12px 46%}
-    .menu-plaque:hover{background:currentColor;box-shadow:0 10px 24px rgba(58,15,30,.22);transform:translateY(-2px)}
-    .menu-plaque.c-burgundy:hover,.menu-plaque.c-olive:hover{color:var(--ivory)}
+    .menu-plaque{appearance:none;font:inherit;cursor:pointer;flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px 20px;border:2px solid var(--bronze);box-shadow:0 0 0 4px rgba(255,255,255,.5) inset,0 8px 18px rgba(58,15,30,.2);text-decoration:none;text-transform:uppercase;font-size:11.5px;letter-spacing:.1em;font-weight:600;position:relative;transition:transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
+    .menu-plaque.c-burgundy{color:var(--burgundy);width:100%;background:radial-gradient(circle at 35% 25%,#fff,var(--baby-pink) 65%,rgba(178,102,122,.55) 100%);clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 22px,100% calc(100% - 22px),calc(100% - 22px) 100%,22px 100%,0 calc(100% - 22px),0 22px)}
+    .menu-plaque.c-olive{color:var(--olive-deep);background:radial-gradient(circle at 35% 25%,#fff,#e7ead9 65%,rgba(111,125,79,.4) 100%);border-radius:46% 12px 46% 12px/12px 46% 12px 46%}
+    .menu-plaque:hover{box-shadow:0 0 0 4px rgba(255,255,255,.5) inset,0 10px 26px rgba(58,15,30,.3);transform:translateY(-2px)}
     .menu-badge-circle{appearance:none;background:radial-gradient(circle at 35% 28%,#fff,var(--baby-pink) 55%,var(--dusty-rose) 100%);font:inherit;cursor:pointer;flex:0 0 auto;width:92px;height:92px;border-radius:50%;border:2px solid var(--bronze);color:var(--dusty-rose-deep);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;box-shadow:0 0 0 4px rgba(255,255,255,.55) inset,0 8px 18px rgba(58,15,30,.2);transition:transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
-    .menu-badge-circle:hover{transform:scale(1.05);box-shadow:0 10px 24px rgba(58,15,30,.25)}
+    .menu-badge-circle:hover{transform:scale(1.05);box-shadow:0 0 0 4px rgba(255,255,255,.55) inset,0 10px 24px rgba(58,15,30,.25)}
     .menu-page-foot{margin-top:22px;color:#9a7f72;font-size:11px;letter-spacing:.14em}
     .menu-page-corner{position:absolute;width:54px;height:78px;color:var(--olive);opacity:.45;pointer-events:none}
     .menu-page-corner.tl{left:12px;top:12px;transform:rotate(-16deg)}
