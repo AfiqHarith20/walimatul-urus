@@ -20,6 +20,16 @@
     .tex-velvet{background:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 1.5%,rgba(255,255,255,.03) 1.5% 3%),var(--olive-deep)}
     .page{display:none}
     .page--active{display:block}
+    .cover-page.page--active{display:flex}
+    .cover-page{min-height:100svh;align-items:center;justify-content:center;isolation:isolate;overflow:hidden;padding:45px 22px}
+    .cover-page-content{position:relative;width:min(100%,520px);text-align:center;padding:60px 20px;color:var(--text-on-olive)}
+    .cover-page-eyebrow{color:var(--bronze)}
+    .cover-page-names{font-size:clamp(40px,10vw,90px);margin:26px 0 40px;color:var(--text-on-olive)}
+    .cover-page-cta{margin-top:22px;color:var(--bronze)}
+    .cover-seal{display:inline-flex;align-items:center;justify-content:center;width:clamp(140px,30vw,200px);height:clamp(140px,30vw,200px);border-radius:50%;border:none;cursor:pointer;background:radial-gradient(circle at 35% 30%,#efe6d2,var(--bronze) 55%,#8a713f 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.4),inset 0 -3px 6px rgba(0,0,0,.35),0 14px 30px rgba(0,0,0,.4);color:var(--olive-deep);font-family:"Italiana",serif;font-size:clamp(14px,2.6vw,17px);line-height:1.3;transition:transform .5s var(--ease-smooth),opacity .5s var(--ease-smooth)}
+    .cover-seal:hover{transform:scale(1.04)}
+    .cover-seal.opening{transform:scale(1.15);opacity:0}
+    .cover-seal-label{pointer-events:none}
     body{margin:0;background:var(--olive-deep);color:var(--ivory);font-family:"Jost",sans-serif;font-weight:400;overflow-x:hidden;width:100%}
     button,input,select,textarea{font-family:"Jost",sans-serif}
     a{color:inherit}
@@ -170,7 +180,7 @@
       .map-cta{flex-wrap:wrap}
     }
     @media(max-width:370px){.paper{padding-left:20px;padding-right:20px}.paper .body-copy{font-size:14px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none;transition-delay:0s}.floating-map,.map-cta,.contact-list a,.contact-list a svg{transition:none}.map-cta:hover,.map-cta:active,.floating-map:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none;transition-delay:0s}.floating-map,.map-cta,.contact-list a,.contact-list a svg,.cover-seal{transition:none}.map-cta:hover,.map-cta:active,.floating-map:hover,.cover-seal:hover,.cover-seal.opening{transform:none}}
   </style>
  </head>
  <body>
@@ -180,7 +190,16 @@
    </symbol>
   </svg>
   <main>
-   <section id="cover" class="page" aria-label="Sampul undangan"></section>
+   <section id="cover" class="page tex-silk cover-page" aria-label="Sampul undangan">
+    <div class="cover-page-content">
+     <p class="eyebrow cover-page-eyebrow">Undangan Perkahwinan</p>
+     <h2 class="script cover-page-names">Juslina &amp; Harith</h2>
+     <button type="button" class="cover-seal" onclick="openCover(this)" aria-label="Klik untuk buka undangan">
+      <span class="cover-seal-label">Klik untuk<br>buka</span>
+     </button>
+     <p class="eyebrow cover-page-cta">Buka Undangan</p>
+    </div>
+   </section>
    <section id="menu" class="page" aria-label="Menu undangan"></section>
    <section id="details" class="page">
    <section id="intro" class="cover canva-section" aria-labelledby="couple-title">
@@ -304,6 +323,16 @@
 
     function goToPage(name){
       location.hash=name;
+    }
+
+    function openCover(btn){
+      const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if(reduceMotion){
+        goToPage('menu');
+        return;
+      }
+      btn.classList.add('opening');
+      setTimeout(()=>goToPage('menu'),500);
     }
 
     function applyRoute(){
