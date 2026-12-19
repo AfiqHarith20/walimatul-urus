@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Juslina &amp; Harith - Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italiana&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --burgundy:#3B0A14;
+    --dusty-rose:#A23B47;
+    --baby-pink:#F2C9CB;
+    --olive:#5C6B2F;
+    --ivory:#F2E6C9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Jost',sans-serif}
+  .page{width:800px;min-height:1000px;position:relative;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+  .script{font-family:'Great Vibes',cursive}
+  .serif{font-family:'Italiana',serif}
+  .eyebrow{font-size:14px;letter-spacing:3px;font-weight:600;text-transform:uppercase}
+  .ornament{font-size:20px;margin:18px 0}
+  .btn{display:inline-block;padding:18px 48px;border-radius:30px;font-size:14px;font-weight:700;letter-spacing:1px;text-decoration:none;text-align:center}
+
+  /* ---- Page 1: Cover ---- */
+  #cover{height:1200px;background:var(--burgundy);justify-content:center;padding:80px 60px;text-align:center}
+  #cover .script{color:var(--ivory);font-size:44px}
+  #cover .eyebrow{color:var(--olive);margin:28px 0 20px}
+  #cover .names{font-family:'Great Vibes',cursive;color:var(--ivory);font-size:76px;line-height:1.15}
+  #cover .names .amp{font-size:42px}
+  #cover .date{color:var(--dusty-rose);font-weight:700;letter-spacing:2px;margin-top:36px}
+  #cover .hijri{color:var(--ivory);opacity:.7;font-size:13px;letter-spacing:1px;margin-top:10px}
+  #cover .btn{background:var(--dusty-rose);color:var(--ivory);margin-top:90px}
+
+  /* ---- Page 2: Menu ---- */
+  #menu{height:900px;background:var(--baby-pink);padding:70px 60px;text-align:center}
+  #menu .script{color:var(--burgundy);font-size:38px}
+  #menu .eyebrow{color:var(--olive);margin-top:16px}
+  .tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;margin-top:60px}
+  .tile{width:320px;height:230px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;text-decoration:none}
+  .tile.t1{background:var(--burgundy);color:var(--ivory)}
+  .tile.t2{background:var(--dusty-rose);color:var(--ivory);margin-top:-18px}
+  .tile.t3{background:var(--olive);color:var(--ivory)}
+  .tile.t4{background:var(--ivory);color:var(--burgundy);margin-top:-18px}
+
+  /* ---- Content pages shared ---- */
+  .content-page{min-height:1100px;padding:80px 70px;text-align:center}
+  .content-page .eyebrow{color:var(--olive)}
+  .content-page h2{font-family:'Italiana',serif;font-size:32px;color:var(--burgundy);margin:20px 0 40px}
+  .content-page .back{margin-top:auto;padding-top:60px}
+  .content-page .back a{background:var(--burgundy);color:var(--ivory)}
+
+  /* Jemputan */
+  #jemputan{background:var(--ivory)}
+  #jemputan p{color:var(--burgundy);font-size:16px;max-width:600px;margin:0 auto 22px}
+  #jemputan .bold{font-weight:700;color:var(--dusty-rose);font-size:20px}
+  #jemputan .italic{font-style:italic;color:var(--olive);font-size:14px}
+
+  /* Tarikh */
+  #tarikh{background:var(--burgundy);color:var(--ivory)}
+  #tarikh h2{color:var(--ivory)}
+  #tarikh .big-date{color:var(--dusty-rose);font-size:22px;font-weight:700;margin-bottom:10px}
+
+  /* Lokasi */
+  #lokasi{background:var(--ivory)}
+  .venue-card{background:var(--burgundy);color:var(--ivory);border-radius:16px;padding:40px;max-width:560px;margin:0 auto 30px;text-align:left}
+  .venue-card h3{font-size:22px;margin-bottom:14px}
+  #lokasi .btn{background:var(--dusty-rose);color:var(--ivory)}
+
+  /* Hubungi */
+  #hubungi{background:var(--baby-pink)}
+  .contact-card{background:var(--ivory);border:2px solid var(--burgundy);border-radius:16px;padding:22px;max-width:480px;margin:0 auto 20px}
+  .contact-card .rel{font-weight:700;color:var(--burgundy);font-size:18px}
+  .contact-card .phone{color:var(--burgundy);font-size:16px;margin-top:4px}
+
+  /* Terima Kasih */
+  #terima{background:var(--burgundy);color:var(--ivory);min-height:900px}
+  #terima h2{color:var(--ivory)}
+  #terima p{max-width:520px;margin:0 auto 50px;font-size:16px}
+  #terima .script{font-size:42px;color:var(--ivory)}
+</style>
+</head>
+<body>
+
+<section class="page" id="cover" data-document-role="page" data-label="Cover">
+  <div class="script">Bismillah</div>
+  <div class="eyebrow">Undangan Walimatul Urus</div>
+  <div class="names">Juslina<span class="amp"> &amp; </span>Harith</div>
+  <div class="date">SABTU &middot; 06 FEBRUARI 2027</div>
+  <div class="hijri">BERSAMAAN DENGAN 29 SYAABAN 1448</div>
+  <a class="btn" href="#menu">BUKA UNDANGAN</a>
+</section>
+
+<section class="page" id="menu" data-document-role="page" data-label="Menu">
+  <div class="script">Juslina &amp; Harith</div>
+  <div class="eyebrow">PILIH UNTUK LIHAT LANJUT</div>
+  <div class="tiles">
+    <a class="tile t1" href="#jemputan">Jemputan</a>
+    <a class="tile t2" href="#tarikh">Tarikh &amp; Masa</a>
+    <a class="tile t3" href="#lokasi">Lokasi Majlis</a>
+    <a class="tile t4" href="#hubungi">Hubungi Keluarga</a>
+  </div>
+</section>
+
+<section class="page content-page" id="jemputan" data-document-role="page" data-label="Jemputan">
+  <div class="eyebrow">DENGAN SEGALA HORMAT</div>
+  <h2>Assalamualaikum w.r.t dan Salam Sejahtera.</h2>
+  <p>Dengan penuh kesyukuran ke hadrat Allah SWT, kami</p>
+  <p class="bold">Rudi bin Maunah &amp; Suri binti Ismail</p>
+  <p>menjemput Dato' / Datin / Tuan / Puan / Encik / Cik sekeluarga untuk hadir memeriahkan Majlis Perkahwinan puteri kami:</p>
+  <p class="bold">Juslina binti Rudi</p>
+  <p class="italic">bersama</p>
+  <p class="bold">Muhammad Afiq Harith bin Harzaki.</p>
+  <div class="back"><a class="btn" href="#menu">&larr; KEMBALI KE MENU</a></div>
+</section>
+
+<section class="page content-page" id="tarikh" data-document-role="page" data-label="Tarikh dan Masa">
+  <div class="eyebrow">TARIKH DAN MASA</div>
+  <h2>Hari Bahagia</h2>
+  <div class="big-date">Sabtu, 06 Februari 2027</div>
+  <div>10:00 pagi &ndash; 5:00 petang</div>
+  <div class="back"><a class="btn" href="#menu">&larr; KEMBALI KE MENU</a></div>
+</section>
+
+<section class="page content-page" id="lokasi" data-document-role="page" data-label="Lokasi Majlis">
+  <div class="eyebrow">LOKASI MAJLIS</div>
+  <h2>Tempat Bersanding</h2>
+  <div class="venue-card">
+    <h3>NIKI GRAND HALL</h3>
+    <div>Jalan Tengah Nipah</div>
+    <div>91100 Lahad Datu, Sabah</div>
+  </div>
+  <a class="btn" href="https://maps.google.com/?q=Niki+Grand+Hall+Lahad+Datu" target="_blank">BUKA LOKASI DI GOOGLE MAPS</a>
+  <div class="back"><a class="btn" href="#menu">&larr; KEMBALI KE MENU</a></div>
+</section>
+
+<section class="page content-page" id="hubungi" data-document-role="page" data-label="Hubungi Keluarga">
+  <div class="eyebrow">SEBARANG PERTANYAAN</div>
+  <h2>Hubungi Keluarga</h2>
+  <div class="contact-card"><div class="rel">Ayah</div><div class="phone">011-3144 4122</div></div>
+  <div class="contact-card"><div class="rel">Ibu</div><div class="phone">013-852 7443</div></div>
+  <div class="contact-card"><div class="rel">Kakak</div><div class="phone">011-3161 5257</div></div>
+  <div class="back"><a class="btn" href="#menu">&larr; KEMBALI KE MENU</a></div>
+</section>
+
+<section class="page content-page" id="terima" data-document-role="page" data-label="Terima Kasih">
+  <div class="eyebrow">DENGAN PENUH KESYUKURAN</div>
+  <h2>Terima Kasih</h2>
+  <p>Terima kasih atas doa dan kehadiran anda. Semoga Allah SWT memberkati majlis ini.</p>
+  <div class="script">Juslina &amp; Harith</div>
+</section>
+
+</body>
+</html>
