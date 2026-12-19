@@ -91,12 +91,17 @@
     .menu-date-badge .month{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
     .menu-links{display:flex;flex-direction:column;gap:13px;align-items:center;width:100%;max-width:300px}
     .menu-links-row{display:flex;gap:13px;align-items:center;justify-content:center;width:100%}
-    .menu-plaque{appearance:none;font:inherit;cursor:pointer;flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px 20px;border:2px solid var(--bronze);box-shadow:0 0 0 4px rgba(255,255,255,.5) inset,0 8px 18px rgba(58,15,30,.2);text-decoration:none;text-transform:uppercase;font-size:11.5px;letter-spacing:.1em;font-weight:600;position:relative;transition:transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
-    .menu-plaque.c-burgundy{color:var(--burgundy);width:100%;background:radial-gradient(circle at 35% 25%,#fff,var(--baby-pink) 65%,rgba(178,102,122,.55) 100%);clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 22px,100% calc(100% - 22px),calc(100% - 22px) 100%,22px 100%,0 calc(100% - 22px),0 22px)}
-    .menu-plaque.c-olive{color:var(--olive-deep);background:radial-gradient(circle at 35% 25%,#fff,#e7ead9 65%,rgba(111,125,79,.4) 100%);border-radius:46% 12px 46% 12px/12px 46% 12px 46%}
-    .menu-plaque:hover{box-shadow:0 0 0 4px rgba(255,255,255,.5) inset,0 10px 26px rgba(58,15,30,.3);transform:translateY(-2px)}
-    .menu-badge-circle{appearance:none;background:radial-gradient(circle at 35% 28%,#fff,var(--baby-pink) 55%,var(--dusty-rose) 100%);font:inherit;cursor:pointer;flex:0 0 auto;width:92px;height:92px;border-radius:50%;border:2px solid var(--bronze);color:var(--dusty-rose-deep);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;box-shadow:0 0 0 4px rgba(255,255,255,.55) inset,0 8px 18px rgba(58,15,30,.2);transition:transform .3s var(--ease-smooth),box-shadow .3s var(--ease-smooth)}
-    .menu-badge-circle:hover{transform:scale(1.05);box-shadow:0 0 0 4px rgba(255,255,255,.55) inset,0 10px 24px rgba(58,15,30,.25)}
+    .menu-plaque{appearance:none;background:none;font:inherit;cursor:pointer;flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px 26px;border:0;text-decoration:none;position:relative;filter:drop-shadow(0 8px 16px rgba(58,15,30,.22));transition:transform .3s var(--ease-smooth),filter .3s var(--ease-smooth)}
+    .menu-plaque.c-burgundy{width:100%;aspect-ratio:300/86}
+    .menu-plaque.c-olive{flex:1 1 auto;aspect-ratio:220/86}
+    .menu-plaque-frame{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+    .menu-plaque-label{position:relative;z-index:1;text-transform:uppercase;font-size:11.5px;letter-spacing:.1em;font-weight:600}
+    .menu-plaque.c-burgundy .menu-plaque-label{color:var(--burgundy)}
+    .menu-plaque.c-olive .menu-plaque-label{color:var(--olive-deep)}
+    .menu-plaque:hover{filter:drop-shadow(0 12px 22px rgba(58,15,30,.3));transform:translateY(-2px)}
+    .menu-badge-circle{appearance:none;background:none;border:0;font:inherit;cursor:pointer;flex:0 0 auto;width:100px;height:100px;position:relative;color:var(--dusty-rose-deep);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;filter:drop-shadow(0 8px 16px rgba(58,15,30,.2));transition:transform .3s var(--ease-smooth),filter .3s var(--ease-smooth)}
+    .menu-badge-circle .menu-plaque-label{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0 14px}
+    .menu-badge-circle:hover{transform:scale(1.05);filter:drop-shadow(0 12px 20px rgba(58,15,30,.25))}
     .menu-page-foot{margin-top:22px;color:#9a7f72;font-size:11px;letter-spacing:.14em}
     .menu-page-corner{position:absolute;width:54px;height:78px;color:var(--olive);opacity:.45;pointer-events:none}
     .menu-page-corner.tl{left:12px;top:12px;transform:rotate(-16deg)}
@@ -257,6 +262,24 @@
     <path d="M50 130 L50 70 M50 70 Q30 55 25 35 M50 70 Q70 55 75 35 M50 70 Q50 45 50 25" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
     <ellipse cx="25" cy="30" rx="10" ry="7" transform="rotate(-20 25 30)" fill="currentColor" opacity=".75" /><ellipse cx="75" cy="30" rx="10" ry="7" transform="rotate(20 75 30)" fill="currentColor" opacity=".75" /><ellipse cx="50" cy="20" rx="9" ry="11" fill="currentColor" opacity=".75" />
    </symbol>
+   <symbol id="scallop-oval" viewBox="0 0 120 120">
+    <path d="M112.00 60.00 Q118.10 70.25 108.86 77.79 Q111.10 89.50 99.83 93.42 Q97.92 105.20 86.00 105.03 Q80.18 115.44 69.03 111.21 Q60.00 119.00 50.97 111.21 Q39.82 115.44 34.00 105.03 Q22.08 105.20 20.17 93.42 Q8.90 89.50 11.14 77.79 Q1.90 70.25 8.00 60.00 Q1.90 49.75 11.14 42.21 Q8.90 30.50 20.17 26.58 Q22.08 14.80 34.00 14.97 Q39.82 4.56 50.97 8.79 Q60.00 1.00 69.03 8.79 Q80.18 4.56 86.00 14.97 Q97.92 14.80 99.83 26.58 Q111.10 30.50 108.86 42.21 Q118.10 49.75 112.00 60.00 Z" fill="url(#frame-fill-rose)" stroke="#c9a24a" stroke-width="2" />
+   </symbol>
+   <symbol id="scallop-plaque-wide" viewBox="0 0 300 86">
+    <path d="M290.00 43.00 Q293.45 47.52 285.93 50.90 Q285.11 56.30 273.96 58.34 Q268.92 64.30 254.79 64.88 Q245.82 71.07 229.53 70.16 Q217.15 76.20 199.64 73.86 Q184.58 79.41 166.88 75.76 Q150.00 80.50 133.12 75.76 Q115.42 79.41 100.36 73.86 Q82.85 76.20 70.47 70.16 Q54.18 71.07 45.21 64.88 Q31.08 64.30 26.04 58.34 Q14.89 56.30 14.07 50.90 Q6.55 47.52 10.00 43.00 Q6.55 38.48 14.07 35.10 Q14.89 29.70 26.04 27.66 Q31.08 21.70 45.21 21.12 Q54.18 14.93 70.47 15.84 Q82.85 9.80 100.36 12.14 Q115.42 6.59 133.12 10.24 Q150.00 5.50 166.88 10.24 Q184.58 6.59 199.64 12.14 Q217.15 9.80 229.53 15.84 Q245.82 14.93 254.79 21.12 Q268.92 21.70 273.96 27.66 Q285.11 29.70 285.93 35.10 Q293.45 38.48 290.00 43.00 Z" fill="url(#frame-fill-burgundy)" stroke="#c9a24a" stroke-width="2" />
+   </symbol>
+   <symbol id="scallop-plaque-narrow" viewBox="0 0 220 86">
+    <path d="M210.00 43.00 Q213.21 48.87 205.11 53.20 Q203.11 60.02 190.90 62.40 Q183.89 69.52 168.78 69.70 Q157.44 76.41 140.90 74.38 Q126.35 80.04 110.00 76.00 Q93.65 80.04 79.10 74.38 Q62.56 76.41 51.22 69.70 Q36.11 69.52 29.10 62.40 Q16.89 60.02 14.89 53.20 Q6.79 48.87 10.00 43.00 Q6.79 37.13 14.89 32.80 Q16.89 25.98 29.10 23.60 Q36.11 16.48 51.22 16.30 Q62.56 9.59 79.10 11.62 Q93.65 5.96 110.00 10.00 Q126.35 5.96 140.90 11.62 Q157.44 9.59 168.78 16.30 Q183.89 16.48 190.90 23.60 Q203.11 25.98 205.11 32.80 Q213.21 37.13 210.00 43.00 Z" fill="url(#frame-fill-olive)" stroke="#c9a24a" stroke-width="2" />
+   </symbol>
+   <radialGradient id="frame-fill-burgundy" cx="35%" cy="25%" r="80%">
+    <stop offset="0%" stop-color="#fff" /><stop offset="60%" stop-color="#f2d9d6" /><stop offset="100%" stop-color="#b2667a" />
+   </radialGradient>
+   <radialGradient id="frame-fill-olive" cx="35%" cy="25%" r="80%">
+    <stop offset="0%" stop-color="#fff" /><stop offset="60%" stop-color="#e7ead9" /><stop offset="100%" stop-color="#6f7d4f" stop-opacity=".75" />
+   </radialGradient>
+   <radialGradient id="frame-fill-rose" cx="35%" cy="25%" r="80%">
+    <stop offset="0%" stop-color="#fff" /><stop offset="55%" stop-color="#f2d9d6" /><stop offset="100%" stop-color="#b2667a" />
+   </radialGradient>
   </svg>
   <main>
    <section id="cover" class="page cover-page" tabindex="-1" aria-label="Sampul undangan">
@@ -293,10 +316,19 @@
       <span class="day">06</span><span class="month">Feb 2027</span>
      </div>
      <div class="menu-links">
-      <button type="button" class="menu-plaque c-burgundy" onclick="goToPage('details')">Butiran Majlis</button>
+      <button type="button" class="menu-plaque c-burgundy" onclick="goToPage('details')">
+       <svg class="menu-plaque-frame" viewBox="0 0 300 86" aria-hidden="true"><use href="#scallop-plaque-wide"></use></svg>
+       <span class="menu-plaque-label">Butiran Majlis</span>
+      </button>
       <div class="menu-links-row">
-       <a class="menu-plaque c-olive" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer">Lokasi Majlis</a>
-       <button type="button" class="menu-badge-circle" onclick="goToDetailsContacts()">Tekan Sini<br>Hubungi</button>
+       <a class="menu-plaque c-olive" href="https://www.google.com/maps/search/?api=1&amp;query=Niki+Grand+Hall%2C+Jln+Tengah+Nipah%2C+Lahad+Datu%2C+Sabah" target="_blank" rel="noopener noreferrer">
+        <svg class="menu-plaque-frame" viewBox="0 0 220 86" aria-hidden="true"><use href="#scallop-plaque-narrow"></use></svg>
+        <span class="menu-plaque-label">Lokasi Majlis</span>
+       </a>
+       <button type="button" class="menu-badge-circle" onclick="goToDetailsContacts()">
+        <svg class="menu-plaque-frame" viewBox="0 0 120 120" aria-hidden="true"><use href="#scallop-oval"></use></svg>
+        <span class="menu-plaque-label">Tekan Sini<br>Hubungi</span>
+       </button>
       </div>
      </div>
      <p class="menu-page-foot">06 Februari 2027 · Lahad Datu, Sabah</p>
